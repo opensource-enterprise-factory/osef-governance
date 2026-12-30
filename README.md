@@ -101,3 +101,7 @@ v0.1 — initialisation documentaire. Benchmark OGEF-001 [consolidé dans main](
 ## Charte fondatrice / Founding charter — OGEF-002
 
 [Version FR](01-institutional-governance/FOUNDING_CHARTER.fr.md) · [Version EN](01-institutional-governance/FOUNDING_CHARTER.en.md) · [Périmètre](01-institutional-governance/INSTITUTIONAL_SCOPE.md) · [Traçabilité et recette](01-institutional-governance/FOUNDING_CHARTER_REVIEW.md). Projet non adopté, soumis à relecture. / Draft under review, not adopted.
+
+## Code of Conduct — OGEF-003
+
+[Code FR](06-ethics-risk-compliance/CODE_OF_CONDUCT.fr.md) · [Code EN](06-ethics-risk-compliance/CODE_OF_CONDUCT.en.md) · [Procédure FR](06-ethics-risk-compliance/REPORTING_AND_ENFORCEMENT.fr.md) · [Procedure EN](06-ethics-risk-compliance/REPORTING_AND_ENFORCEMENT.en.md) · [Traçabilité, recette et gate d'entrée en vigueur / Traceability, acceptance and entry-into-force gate](06-ethics-risk-compliance/CODE_OF_CONDUCT_REVIEW.md). Projet non adopté, canal non confirmé, relecture indépendante et avis juridique requis. / Draft not adopted, channel not confirmed, independent and legal review required.
