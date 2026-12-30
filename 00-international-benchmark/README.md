@@ -1,42 +1,55 @@
 # OGEF-001 — International Commercial Open Source Governance Benchmark
 
-> Projet de travail / Working draft — non adopté / not adopted. Aucun mandat, nomination, engagement ou déploiement autorisé.
+> Projet de travail / Working draft — non adopté / not adopted. Analyse documentaire, pas un audit de conformité ni un avis juridique. Aucune nomination, décision commerciale ou adoption autorisée.
 
-Issue: [OGEF-001 #1](https://github.com/opensource-enterprise-factory/osef-governance/issues/1). **Préparation uniquement / Preparation only**. Le corpus de 20 organisations et les liens ci-dessous sont des pistes primaires à vérifier, pas des résultats d'étude. Les catégorisations sont provisoires; vérifier statut, structure juridique, groupe et modèle actuel. Une entreprise peut utiliser plusieurs licences, dont des licences non Open Source; ne pas conclure sur la seule marque.
+Issue [OGEF-001 #1](https://github.com/opensource-enterprise-factory/osef-governance/issues/1); consultation 2026-12-30. **Analyse documentaire exécutée sur les 20 cas / Documentary review completed on 20 cases**, soumise à relecture indépendante. Ne constitue pas un audit exhaustif des entreprises ni une preuve d'application effective. Les sources et limites sont documentées.
 
-| # | Organisation candidate | Type indicatif | Point de départ officiel à vérifier | Focus |
-|---|---|---|---|---|
-| 1 | Linux Foundation | Fondation / Foundation | https://www.linuxfoundation.org/ | Gouvernance des projets, financement, membres |
-| 2 | Apache Software Foundation | Fondation / Foundation | https://apache.org/theapacheway/ | PMC, mérite, consensus |
-| 3 | CNCF | Fondation / Foundation | https://contribute.cncf.io/projects/best-practices/governance/ | TOC, maturité, maintien |
-| 4 | Eclipse Foundation | Fondation / Foundation | https://www.eclipse.org/projects/handbook/ | Processus projet, IP, releases |
-| 5 | OpenInfra Foundation | Fondation / Foundation | https://openinfra.dev/ | Gouvernance technique, sponsoring |
-| 6 | Open Source Initiative | Organisation / Organization | https://opensource.org/ | Charte, licences, conseil |
-| 7 | Red Hat | Entreprise / Company | https://www.redhat.com/ | Upstream, support, offres |
-| 8 | Canonical | Entreprise / Company | https://canonical.com/ | Communauté, maintenance, abonnements |
-| 9 | SUSE | Entreprise / Company | https://www.suse.com/ | Distribution, communauté, support |
-| 10 | GitLab | Entreprise / Company | https://about.gitlab.com/ | Handbook, modèle commercial, contribution |
-| 11 | Elastic | Entreprise / Company | https://www.elastic.co/ | Licences par produit/version, relations communautaires |
-| 12 | Grafana Labs | Entreprise / Company | https://grafana.com/ | Licences, offres, gouvernance produit |
-| 13 | HashiCorp | Entreprise / Company | https://www.hashicorp.com/ | Licences par version, communauté, évolution |
-| 14 | MongoDB | Entreprise / Company | https://www.mongodb.com/ | Licences, services managés, communauté |
-| 15 | Nextcloud | Entreprise / Company | https://nextcloud.com/ | Communauté, entreprise, intégration |
-| 16 | Percona | Entreprise / Company | https://www.percona.com/ | Support, services, upstream |
-| 17 | MariaDB | Entreprise / Company | https://mariadb.com/ | Distinguer entreprise et fondation, licences |
-| 18 | Odoo | Entreprise / Company | https://www.odoo.com/ | Éditions, partenaires, licences |
-| 19 | WSO2 | Entreprise / Company | https://wso2.com/ | Produits, support, contribution |
-| 20 | Aiven | Entreprise / Company | https://aiven.io/ | Services managés, contribution et dépendances |
+## Synthèse / Executive summary
+- Modèle institutionnel : les fondations montrent l'intérêt de déléguer la technique sans déléguer automatiquement l'autorité juridique/financière. CNCF et OpenInfra appartiennent à LF; MariaDB distingue fondation et société. OSEF doit concevoir des fonctions claires avant des entités.
+- Modèle économique : la valeur commerciale peut porter sur expertise, maintenance, qualification, sécurité, support et services managés. Les modèles d'édition payante existent mais ne sont pas automatiquement préférables; aucune conclusion de rentabilité ou tarification sur les seules sources.
+- Open Source : vérifier la licence par version/édition, et distinguer OSI, source-available, propriétaire; les cas Elastic, HashiCorp, MongoDB, Odoo illustrent pourquoi ce contrôle est indispensable.
+- NAWA : séparer volontariat et mission rémunérée; engagement libre et preuves, rôles non-code, retrait et transfert, pas de promesse de SLA non contractualisée. Code FR/EN, canal confidentiel et recours indépendant avant adoption.
+- OSEF : prioriser chartes et sécurité de la communauté, gate IP, puis maturité, upstream, offres et audit; ni nomination ni adoption.
 
-## Méthode / Method
-1. Définir dimensions et périmètre (2 h). 2. Collecter les documents primaires et examiner les vingt cas (10 h, première passe; réestimer si nécessaire). 3. Comparer, identifier limites et recommandations (3 h). 4. Relire liens, versions et conclusions (1 h).
+English: Separate legal/financial authority from technical stewardship; foundation, company and project structures cannot be conflated. Revenue may derive from support, managed services, integration and assurance, not merely code access. Verify licensing per version/edition; protect volunteer time and distinguish paid missions. Prioritize charter, conduct and independent appeal; license gate, evidence-based maturity, upstream, service governance and audit. No appointments or adoption.
 
-Dimensions : mission et statut, organe stratégique, comité technique, vote/quorum, parcours contributeur, code de conduite et recours, conflits d'intérêts, licences par version, IP/upstream, modèle économique (support/abonnement/hébergement/édition), transparence, sécurité et cycle de maturité, applicabilité OSEF (NAWA, Afrique, ADVISE/BUILD/OPERATE). Ne pas confondre pratique documentée et mise en œuvre effective.
+## Livrables / Deliverables
+- [Matrice comparative / Comparative matrix](MATRIX.md)
+- [Recommandations OSEF et NAWA / Recommendations and 90-day roadmap](RECOMMENDATIONS.md)
+- [Registre des sources / Source register](SOURCES.md)
+- 20 fiches individuelles FR/EN / 20 bilingual cases:
+  - [01 — Linux Foundation](cases/01-linux-foundation.md) — Fondation / foundation
+  - [02 — Apache Software Foundation](cases/02-apache.md) — Fondation / foundation
+  - [03 — Cloud Native Computing Foundation (CNCF)](cases/03-cncf.md) — Programme/fondation au sein de LF / LF-hosted foundation
+  - [04 — Eclipse Foundation](cases/04-eclipse.md) — Fondation / foundation
+  - [05 — OpenInfra Foundation](cases/05-openinfra.md) — Programme/fondation au sein de LF / LF-hosted foundation
+  - [06 — Open Source Initiative (OSI)](cases/06-osi.md) — Organisation de normalisation/association non lucrative / nonprofit standards advocate
+  - [07 — Red Hat](cases/07-red-hat.md) — Entreprise / company
+  - [08 — Canonical / Ubuntu](cases/08-canonical.md) — Entreprise et projet communautaire / company and community project
+  - [09 — SUSE / openSUSE](cases/09-suse.md) — Entreprise et projet communautaire / company and community project
+  - [10 — GitLab](cases/10-gitlab.md) — Entreprise / company
+  - [11 — Elastic](cases/11-elastic.md) — Entreprise / company
+  - [12 — Grafana Labs](cases/12-grafana.md) — Entreprise / company
+  - [13 — HashiCorp](cases/13-hashicorp.md) — Entreprise / company
+  - [14 — MongoDB](cases/14-mongodb.md) — Entreprise / company
+  - [15 — Nextcloud](cases/15-nextcloud.md) — Entreprise / company
+  - [16 — Percona](cases/16-percona.md) — Entreprise / company
+  - [17 — MariaDB Corporation / MariaDB Foundation](cases/17-mariadb.md) — Entreprise + fondation distincte / distinct company and foundation
+  - [18 — Odoo](cases/18-odoo.md) — Entreprise / company
+  - [19 — WSO2](cases/19-wso2.md) — Entreprise / company
+  - [20 — Aiven](cases/20-aiven.md) — Entreprise / company
 
-### Fiche type / Case sheet
-- Nom, type vérifié, périmètre, version/date; auteur de la revue à désigner.
-- Pour chaque dimension : affirmation factuelle, source officielle exacte (URL, titre, section, date de publication ou révision et date de consultation), extrait paraphrasé, limites et degré de confiance; licence exacte par composant/version, lien LICENSE/SPDX si applicable.
-- Pratique transposable, conditions, risques, adaptation OSEF, chantier OGEF concerné.
-- Si aucune preuve : non documenté / not established. Aucun score arbitraire. Évaluation proposée 0=non documenté (pas absence de pratique), 1=partiel, 2=explicite, NA=non applicable; conserver les preuves et ne pas produire de classement global sans méthode validée.
+## Méthode et limites / Method and limitations
+Grille initiale : statut, mandat et vote, contribution, conduite/recours, IP/licences, économie, transparence et risques; vérifier sources institutionnelles, docs, textes de licence, dépôts et date/version. 87 entrées de sources primaires (certaines URL réutilisées); ouverture directe ou extrait indexé signalé dans le registre. Les sources non datées et non figées ne sont pas traitées comme contractuelles actuelles. Ne pas confondre documentation et exécution; ND indique absence de preuve dans le corpus. Aucun classement global ni score arbitraire. Voir limites Odoo et WSO2 dans [registre](SOURCES.md).
 
-### Recette / Acceptance
-20 fiches distinctes, matrice comparative (dimensions × organisations), synthèse FR/EN, sources primaires datées vérifiées, limites et recommandations priorisées, revue indépendante. Aucun contact externe. Le benchmark reste à exécuter.
+Method: review institutional and technical documents, conduct, licenses and product/offer information; record version/date and scope, distinguish corporate/foundation/project; mark unknowns and direct access limitations, do not infer actual performance. Independent review pending.
+
+## Recette / Acceptance
+- [x] 20 cas distincts, 20 fiches bilingues.
+- [x] Matrice qualitative et recommandations reliées aux chantiers.
+- [x] Sources primaires, date de consultation et limites documentées.
+- [ ] Relecture indépendante, vérifications directes restantes et validation de PR.
+- [ ] Adoption institutionnelle distincte (hors OGEF-001).
+
+## Cadrage initial préservé / Original scope
+Le cadrage du corpus et la grille sont conservés dans l'historique de la PR #13 et du commit de fusion 8bf6e339aa121307c4dff2fff1d80e3b0f35b68b. Charges initiales 16 h indicatives, non pointage réalisé.
