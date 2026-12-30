@@ -12,3 +12,7 @@ Modèles de travail / Working templates (non adoptés):
 - Rapport PMC: période, risques, gates, contributions, preuves, décisions demandées.
 - Accord membre: rôle, disponibilité, charte versionnée, confidentialité, droits/licences, retrait, conditions distinctes de mission rémunérée; validation juridique préalable.
 - Registre décision: voir [modèle](../10-decision-register/README.md).
+
+## Quatre Books OSEF / Four OSEF Books
+
+[OPEBF · Guide et modèles / Guide and templates](opebf/README.md) — Construire, présenter, vendre et conseiller / Build, present, sell and advise. Proposition en revue, sans adoption / Draft under review, not adopted.
