@@ -92,8 +92,12 @@ Cibles proposées: 100% membres ayant accepté les chartes; dépôts couverts; d
 
 ## Statut / Status
 
-v0.1 — initialisation documentaire. Benchmark à réaliser; avis juridique, règles de quorum, nomination, canal de signalement, politique financière et adoption restent à valider. Aucun contact externe, changement d'autorisation, fusion automatique ou démarrage opérationnel.
+v0.1 — initialisation documentaire. Benchmark OGEF-001 [consolidé dans main](00-international-benchmark/README.md) (fusion documentaire, non adoption); avis juridique, règles de quorum, nomination, canal de signalement, politique financière et adoption restent à valider. Aucun contact externe, changement d'autorisation, fusion automatique ou démarrage opérationnel.
 
 ## Quatre Books OSEF / Four OSEF Books
 
 [OPEBF · Guide et modèles / Guide and templates](09-templates/opebf/README.md) — Construire, présenter, vendre et conseiller / Build, present, sell and advise. Proposition en revue, sans adoption / Draft under review, not adopted.
+
+## Charte fondatrice / Founding charter — OGEF-002
+
+[Version FR](01-institutional-governance/FOUNDING_CHARTER.fr.md) · [Version EN](01-institutional-governance/FOUNDING_CHARTER.en.md) · [Périmètre](01-institutional-governance/INSTITUTIONAL_SCOPE.md) · [Traçabilité et recette](01-institutional-governance/FOUNDING_CHARTER_REVIEW.md). Projet non adopté, soumis à relecture. / Draft under review, not adopted.
