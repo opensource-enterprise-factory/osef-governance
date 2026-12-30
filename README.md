@@ -93,3 +93,7 @@ Cibles proposées: 100% membres ayant accepté les chartes; dépôts couverts; d
 ## Statut / Status
 
 v0.1 — initialisation documentaire. Benchmark à réaliser; avis juridique, règles de quorum, nomination, canal de signalement, politique financière et adoption restent à valider. Aucun contact externe, changement d'autorisation, fusion automatique ou démarrage opérationnel.
+
+## Quatre Books OSEF / Four OSEF Books
+
+[OPEBF · Guide et modèles / Guide and templates](09-templates/opebf/README.md) — Construire, présenter, vendre et conseiller / Build, present, sell and advise. Proposition en revue, sans adoption / Draft under review, not adopted.
