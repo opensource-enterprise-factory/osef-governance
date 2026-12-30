@@ -97,3 +97,5 @@ v0.1 — initialisation documentaire. Benchmark à réaliser; avis juridique, r�
 ## Quatre Books OSEF / Four OSEF Books
 
 [OPEBF · Guide et modèles / Guide and templates](09-templates/opebf/README.md) — Construire, présenter, vendre et conseiller / Build, present, sell and advise. Proposition en revue, sans adoption / Draft under review, not adopted.
+
+[Audit des quatre Books et tableau de bord 2027 / Four Books audit and dashboard](11-governance-audit/portefeuille-2027.md)
