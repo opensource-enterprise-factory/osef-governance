@@ -1,0 +1,41 @@
+# OSEF Code of Conduct 2027–2030 — English
+
+> Draft v0.2 · 30 December 2026 · OGEF-003 #3 · not adopted, no disciplinary effect. A documentation merge is not adoption, appointment or contract modification.
+[Français](CODE_OF_CONDUCT.fr.md) · [Proposed procedure](REPORTING_AND_ENFORCEMENT.en.md) · [Review dossier](CODE_OF_CONDUCT_REVIEW.md)
+
+## Purpose and scope
+OSEF (Open Source Enterprise Factory) seeks a professional, inclusive, safe and accountable environment for enterprise open source. This draft translates the twelve values of the [founding charter](../01-institutional-governance/FOUNDING_CHARTER.en.md) into observable conduct. After adoption it would cover members, candidates, contributors, leaders, representatives, contractors and partners taking part in OSEF activities, within applicable responsibilities and agreements: repositories, code reviews, messaging, meetings, Labs, training, Meetups, ADVISE/BUILD/OPERATE assignments and physical or digital events. External conduct would be in scope only where concretely connected to an OSEF activity or authorized OSEF representation. The draft does not indiscriminately regulate private life or employer-employee relationships.
+
+Existing legal, contractual and community obligations remain unchanged. Upstream communities apply their own rules; OSEF does not replace their authorities. No title or power is created.
+
+## The fifteen commitments
+| No. | Commitment | Expected conduct | Incompatible conduct |
+|---|---|---|---|
+| 1 | Respect for people and differences | Listen, critique ideas and evidence without personal attacks; respect pronouns, languages and personal boundaries. | Insults, public humiliation, threats, personal attacks. |
+| 2 | Inclusion and non-discrimination | Fair access, reasonable accessibility, welcoming beginners and diverse paths. | Discrimination including on grounds of origin, nationality, language, age, gender, orientation, disability, religion or social circumstances; intimidation, harassment, unwanted sexual advances. |
+| 3 | Integrity | Describe skills, results, certifications, sources, demo limitations and maturity accurately; correct mistakes. | Plagiarism, falsified evidence or references, misrepresented expertise, fabricated metrics. |
+| 4 | Responsible commitment | Accept realistic tasks, flag obstacles as soon as possible and document handover. | Deliberately concealing material risks, pretending work is complete or committing others without consent. |
+| 5 | Collaboration and knowledge sharing | Document, share authorized knowledge, mentor, debate constructively and encourage reuse. | Sabotage, deliberate obstruction, withholding others' contributions or unauthorized disclosure in the name of sharing. |
+| 6 | Confidentiality | Classify and limit internal, customer and partner information; use authorized channels only. | Publishing secrets, individual records, contracts or customer information without permission; sharing sensitive screenshots. |
+| 7 | Licenses and third-party rights | Check provenance, license/version, attribution and rights before publication, distribution or offers; prefer upstream where permitted. | Unauthorized copying, removal of notices, false open-source classification, misappropriating others' work. |
+| 8 | Conflicts of interest | Declare relevant professional, financial, family or other interests to the authorized function; recuse when needed. | Concealing conflicts, deciding one's own case, improperly favoring a supplier, sponsor or close associate. |
+| 9 | Protection of data, access and infrastructure | Minimize data, protect secrets, use authorized least-privilege access and report anomalies safely. | Unauthorized access, credential sharing, exfiltration, intrusive tests outside scope, exposure of personal data. |
+| 10 | Communication and representation | Distinguish personal opinion, Lab evidence and official positions; verify authority before speaking or promising for OSEF. | Impersonating a mandate, unauthorized guarantees or announcements, misleading use of trademarks or affiliations. |
+| 11 | Commercial ethics | Present validated capability, limits, prices and terms; declare gifts/interests under rules to be defined; distinguish impartial advice from selling. | Bribery, hidden commissions, fraud, deception, abusive sales pressure or promises beyond capacity. |
+| 12 | Accountability, review and evaluation | Follow applicable PR-only and controls, provide evidence, seek independent review and correct gaps. | Bypassing controls, unauthorized self-approval, destroying evidence or manipulating conclusions. |
+| 13 | Recognition of contributions | Credit technical and nontechnical contributions: research, documentation, translation, mentoring, education, community and authorized commercial work. | Deliberately erasing attribution, claiming others' work or favoritism outside agreed criteria. |
+| 14 | Non-retaliation | Protect anyone reporting in good faith, witnessing or participating in a review; do not presume misconduct before a decision. | Threats, punitive exclusion, pressure, identity disclosure or reduced opportunities in retaliation; knowingly fabricated reports. An unsubstantiated report is not inherently abusive. |
+| 15 | Respect for time and personal/professional obligations | Freely declared availability; asynchronous planning; respect for rest, family and employer obligations. | Pressure to work continuously, sanctions solely for NAWA unavailability, unauthorized use of employer resources. |
+
+Examples are illustrative, not exhaustive. Reasoned disagreement, declining an assignment, reporting an error or respectful professional critique are not in themselves misconduct. No one should have to disclose a protected characteristic or personal circumstances to participate.
+
+## NAWA — Nights and Weekends
+NAWA is voluntary, without presumed continuous availability. Explicit consent before commitment; proportionate availability and tasks; alerts and handover as soon as possible; reassignment without sanction solely for unavailability; respect withdrawal and access review by authorized persons. Necessary project reassignment is not a sanction. Contributions use resources for which access and rights exist. A paid assignment or production on-call duty requires a separate prior agreement on scope, time, terms, compensation, responsibilities, rights and security; volunteering does not constitute agreement to unpaid client work or an SLA. Legal responsibilities and participant status require separate assessment.
+
+## Reporting, fairness and measures
+Following adoption and prior activation of a secure channel, any affected person could report a concern in good faith without confronting anyone directly. The [procedure](REPORTING_AND_ENFORCEMENT.en.md) describes intake, protection, triage, conflicts, fair investigation with opportunity to respond, reasoned decision, independent appeal and retention. Never place named reports or sensitive evidence in a public issue/PR. No operational OSEF channel is created or confirmed by this draft. In immediate danger prioritize personal safety and relevant local emergency services; an internal procedure is not an emergency service. External reporting obligations and parties' rights are not displaced.
+
+Measures contemplated, only after adoption of the relevant authority, procedure and text, range from reminders, warnings and guidance to proportionate restrictions, suspension or exclusion from spaces under OSEF control. Interim safeguards are not sanctions; decisions do not prejudge contractual, disciplinary or judicial rights. Protect both parties and ensure opportunity to respond and appeal; confidentiality on a need-to-know basis and subject to applicable obligations, not an absolute promise.
+
+## Revision and adoption
+Proposed canonical documentary source: osef-governance; FR/EN versions have equal draft status, divergences to be resolved before adoption with no predetermined language precedence. Changes through PR and independent review. Legal assessment, defined mandates and channel, fictional exercise, separate dated decision, distribution and training are prerequisites. No .github change, permission change, appointment, external contact or implementation authorized. See [checklist](CODE_OF_CONDUCT_REVIEW.md).
